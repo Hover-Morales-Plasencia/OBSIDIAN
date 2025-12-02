@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CSS/Enlaces importantes.md",
+                "file": "RUTA DE ESTUDIO/1. Herramientas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Enlaces importantes"
+              "title": "1. Herramientas"
             }
           }
         ]
@@ -181,14 +181,18 @@
       "templates:Insertar plantilla": false,
       "command-palette:Abrir paleta de comandos": false,
       "audio-recorder:Iniciar/Detener la grabación": false,
-      "bases:Crear nueva base": false
+      "bases:Crear nueva base": false,
+      "githobs:Manage a github issue": false
     }
   },
   "active": "1bcc42cbdcc843dc",
   "lastOpenFiles": [
+    "CSS/Primer Github.md",
+    "CSS/Sin título.md",
+    "Sin título.md",
+    "CSS/Enlaces importantes.md",
     "CSS/Estudio CSS.md",
     "CSS/Untitled.md",
-    "CSS/Enlaces importantes.md",
     "Untitled.md",
     "RUTA DE ESTUDIO/1. Herramientas.md",
     "CSS",
